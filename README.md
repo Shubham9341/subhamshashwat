@@ -5,8 +5,8 @@
 
 ## 🚀 About Me:
 
-- 👨‍🎓 First-year B.Tech CSE student  
-- ⚙️ Interested in DSA, System Design, Cybersecurity & AI  
+- 👨‍🎓 Second year B.Tech CSE student  
+- ⚙️ Interested in DSA, System Design,AI. 
 - 🧠 Learning C++, Python, Linux, and Web Development  
 - 💼 Aspiring to build my own startup & become an independent creator  
 - 🎙️ Host of the podcast [**Being Natural**](#)  
@@ -18,7 +18,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shashwatsubham)  
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=instagram&logoColor=white)](https://instagram.com/your_instagram_handle)  
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=youtube&logoColor=white)](https://youtube.com/@yourchannel)  
 [![Email](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white)](mailto:subham.shashwat@example.com)
 
 ---
